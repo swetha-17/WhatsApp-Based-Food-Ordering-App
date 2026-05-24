@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pytest
+pytest-asyncio
+pydantic
+python-dotenv
+httpx
+pydantic-settings
+twilio
+python-multipart

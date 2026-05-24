@@ -1,0 +1,24 @@
+[2026-05-24 20:23:39] MOCK TO: whatsapp:+1234567890 | MESSAGE: Hello Test User! Your order #1 has been received. Total: $30.00. We will notify you when it's preparing.
+[2026-05-24 20:23:40] MOCK TO: whatsapp:+1234567890 | MESSAGE: Hello Test User! Your order #1 has been received. Total: $15.00. We will notify you when it's preparing.
+[2026-05-24 20:23:41] MOCK TO: whatsapp:+1234567890 | MESSAGE: Hi Test User, update on order #1: The status is now 'preparing'.
+[2026-05-24 20:23:42] MOCK TO: whatsapp:+1234567890 | MESSAGE: Hello Test User! Your order #1 has been received. Total: $15.00. We will notify you when it's preparing.
+[2026-05-24 20:23:45] MOCK TO: whatsapp:+1234567890 | MESSAGE: Hi Test User, we're sorry but your order #1 has been canceled.
+[2026-05-24 20:27:41] MOCK TO: whatsapp:+919876543210 | MESSAGE: Hello SDK Test Customer! Your order #1 has been received. Total: $25.98. We will notify you when it's preparing.
+[2026-05-24 20:27:49] MOCK TO: whatsapp:+919876543210 | MESSAGE: Hi SDK Test Customer, update on order #1: The status is now 'preparing'.
+[2026-05-24 21:20:13] MOCK TO: whatsapp:+919876543210 | MESSAGE: Hello SDK Test Customer! Your order #2 has been received. Total: $25.98. We will notify you when it's preparing.
+[2026-05-24 21:20:21] MOCK TO: whatsapp:+919876543210 | MESSAGE: Hi SDK Test Customer, update on order #2: The status is now 'preparing'.
+[2026-05-24 21:42:42] MOCK TO: whatsapp:+1234567890 | MESSAGE: Hello Test User! Your order #1 has been received. Total: $30.00. We will notify you when it's preparing.
+[2026-05-24 21:42:43] MOCK TO: whatsapp:+1234567890 | MESSAGE: Hello Test User! Your order #1 has been received. Total: $15.00. We will notify you when it's preparing.
+[2026-05-24 21:42:45] MOCK TO: whatsapp:+1234567890 | MESSAGE: Hi Test User, update on order #1: The status is now 'preparing'.
+[2026-05-24 21:42:46] MOCK TO: whatsapp:+1234567890 | MESSAGE: Hello Test User! Your order #1 has been received. Total: $15.00. We will notify you when it's preparing.
+[2026-05-24 21:42:48] MOCK TO: whatsapp:+1234567890 | MESSAGE: Hi Test User, we're sorry but your order #1 has been canceled.
+[2026-05-24 22:06:33] MOCK TO: whatsapp:+1234567890 | MESSAGE: Hello Test User! Your order #1 has been received. Total: $30.00. We will notify you when it's preparing.
+[2026-05-24 22:06:34] MOCK TO: whatsapp:+1234567890 | MESSAGE: Hello Test User! Your order #1 has been received. Total: $15.00. We will notify you when it's preparing.
+[2026-05-24 22:06:34] MOCK TO: whatsapp:+1234567890 | MESSAGE: Hi Test User, update on order #1: The status is now 'preparing'.
+[2026-05-24 22:06:35] MOCK TO: whatsapp:+1234567890 | MESSAGE: Hello Test User! Your order #1 has been received. Total: $15.00. We will notify you when it's preparing.
+[2026-05-24 22:06:36] MOCK TO: whatsapp:+1234567890 | MESSAGE: Hi Test User, we're sorry but your order #1 has been canceled.
+[2026-05-24 22:12:08] MOCK TO: whatsapp:+1234567890 | MESSAGE: Hello Test User! Your order #1 has been received. Total: $30.00. We will notify you when it's preparing.
+[2026-05-24 22:12:08] MOCK TO: whatsapp:+1234567890 | MESSAGE: Hello Test User! Your order #1 has been received. Total: $15.00. We will notify you when it's preparing.
+[2026-05-24 22:12:09] MOCK TO: whatsapp:+1234567890 | MESSAGE: Hi Test User, update on order #1: The status is now 'preparing'.
+[2026-05-24 22:12:11] MOCK TO: whatsapp:+1234567890 | MESSAGE: Hello Test User! Your order #1 has been received. Total: $15.00. We will notify you when it's preparing.
+[2026-05-24 22:12:14] MOCK TO: whatsapp:+1234567890 | MESSAGE: Hi Test User, we're sorry but your order #1 has been canceled.
